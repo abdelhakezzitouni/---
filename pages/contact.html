@@ -1,0 +1,118 @@
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>اتصل بنا – المديرية الجهوية لقطاع الشباب – الداخلة</title>
+  <link rel="stylesheet" href="../style/styles.css">
+</head>
+<body>
+  <!-------------- Header -------------->
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <img src="../assets/img/logo.png" class="brand-logo">
+          <button class="burger">☰</button>
+        <ul>
+          <li><a class="" href="../index.html">الرئيسية</a></li>
+          <li><a class="" href="./activities.html">الأنشطة</a></li>
+          <li><a class="" href="./news.html">الأخبار</a></li>
+          <li><a class="" href="./faq.html">الأسئلة الشائعة</a></li>
+          <li><a class="active" href="./contact.html">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!----------------- Contact ----------------->
+  <section class="section">
+    <div class="container">
+      <h2>اتصل بنا</h2>
+      <p class="lead">يسعدنا تواصلكم واقتراحاتكم.</p>
+      <div class="cards" style="grid-template-columns:2fr 1fr">
+        <form class="card" onsubmit="event.preventDefault(); alert('تم إرسال رسالتك بنجاح. شكرًا لتواصلك!'); this.reset();">
+          <label>الاسم الكامل
+            <input required type="text" name="name" placeholder="اسمك" style="width:100%; padding:12px; border-radius:10px; border:1px solid rgba(0,59,163,.18); margin-top:6px">
+          </label>
+          <div style="height:10px"></div>
+          <label>البريد الإلكتروني
+            <input required type="email" name="email" placeholder="example@mail.com" style="width:100%; padding:12px; border-radius:10px; border:1px solid rgba(0,59,163,.18); margin-top:6px">
+          </label>
+          <div style="height:10px"></div>
+          <label>الموضوع
+            <input type="text" name="subject" placeholder="موضوع الرسالة" style="width:100%; padding:12px; border-radius:10px; border:1px solid rgba(0,59,163,.18); margin-top:6px">
+          </label>
+          <div style="height:10px"></div>
+          <label>الرسالة
+            <textarea required name="message" rows="6" placeholder="اكتب رسالتك هنا..." style="width:100%; padding:12px; border-radius:10px; border:1px solid rgba(0,59,163,.18); margin-top:6px"></textarea>
+          </label>
+          <div style="height:10px"></div>
+          <button class="btn" type="submit">إرسال</button>
+        </form>
+        <aside class="card">
+          <h3>معلومات الاتصال</h3>
+          <p class="muted">المديرية الجهوية لقطاع الشباب – الداخلة</p>
+          <p class="muted">الهاتف: 0500000000</p>
+          <p class="muted">البريد: dakhla@gmail.com</p>
+          <div class="spacer"></div>
+          <h3>الموقع على الخريطة</h3>
+          <iframe title="خارطة الموقع" style="border:0; width:100%; height:220px; border-radius:12px"
+            loading="lazy" allowfullscreen
+            src="https://www.google.com/maps?q=Dakhla%2C%20Morocco&output=embed"></iframe>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+<footer class="footer" role="contentinfo">
+    <div class="container footer-top">
+      <div class="footer-grid">
+        <div>
+          <h4>عن المديرية</h4>
+          <p class="muted">نهدف إلى تمكين الشباب عبر برامج وأنشطة تربوية وثقافية ورياضة وورشات تكوينية.</p>
+          <div class="kpis">
+            <span class="kpi">📍 الداخلة</span>
+            <span class="kpi">☎ 0500000000</span>
+            <span class="kpi">✉ dakhla@gmail.com</span>
+          </div>
+        </div>
+        <div>
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="./activities.html">الأنشطة</a></li>
+            <li><a href="./news.html">الأخبار</a></li>
+            <li><a href="./faq.html">الأسئلة الشائعة</a></li>
+            <li><a href="./contact.html">اتصل بنا</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ساعات العمل</h4>
+          <table class="table">
+            <thead><tr><th>اليوم</th><th>الوقت</th></tr></thead>
+            <tbody>
+              <tr><td>الإثنين - السبت</td><td>09:00 - 16:00</td></tr>
+              <tr><td>الجمعة</td><td>09:00 - 12:30</td></tr>
+              <tr><td>الأحد</td><td>مغلق</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <h4>تابعنا</h4>
+          <div class="social">
+            <img src="../assets/img/icons/facebook.png">
+            <img src="../assets/img/icons/instagram.png">
+            <img src="../assets/img/icons/youtube.png">
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copy">
+      <div class="blu"><a href="https://abdelhakezztouni.netlify.app/">صمم وبني من عبدالحق الزيتوني</a></div>
+      <div class="cop">© جميع الحقوق محفوظة – المديرية الجهوية لقطاع الشباب – الداخلة</div>
+    </div>
+  </footer>
+  <!---------- script link ---------->
+  <script src="../script/script.js"></script>
+</body>
+</html>
